@@ -1,0 +1,26 @@
+body{
+    background-image:url(flag.jpg);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-attachment: fixed;
+    background-size:cover;
+}
+button{
+    border-style:solid;
+    border-width:4px;
+    border-color: rgb(70, 0, 0);
+    border-radius:10px
+}
+h1{
+    color:goldenrod;
+    font-family:"Changa One"
+}
+h3{
+    color:goldenrod;
+    font-family: "Rock Salt"
+}
+.gallery.html{
+    flex:1;
+    text-align: center;
+}
+
